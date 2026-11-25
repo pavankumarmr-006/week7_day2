@@ -1,0 +1,6 @@
+Company Leave Policy
+Employees get 12 casual leaves per year.
+Employees get 10 sick leaves per year.
+Manager approval is required for more than 3 consecutive leave days.
+Employees must inform their manager before taking leave.
+Unused leaves cannot be carried forward.
